@@ -22,6 +22,7 @@
 | WeTextProcessor | 语音识别TN工具包 | [GitHub](https://github.com/wenet-e2e/WeTextProcessing) |
 | NeMo | Nvidia端到端语音处理工具包 | [GitHub](https://github.com/NVIDIA/NeMo) |
 | Russian asr | 俄语识别推理代码 | [GitHub](https://github.com/salute-developers/gigaam) |
+| ASR Transcriber | Windows 桌面离线转写工具，支持 Qwen3-ASR 与 faster-whisper，导出 txt/SRT | [GitHub](https://github.com/Yang-YTY123/asr-transcriber) |
 
 ### 数据集
 
